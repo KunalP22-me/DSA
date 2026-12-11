@@ -150,7 +150,7 @@ flowchart LR
 <td><b>2-pointer</b></td>
 
 <td>
-<img src="https://progress-bar.xyz/165/?title=Progress&width=250" />
+<img src="https://progress-bar.xyz/170/?title=Progress&width=250" />
 </td>
 
 </tr>
