@@ -249,7 +249,7 @@ flowchart LR
 <td><b>Greedy Approch</b></td>
 
 <td>
-<img src="https://progress-bar.xyz/270/?title=Progress&width=250" />
+<img src="https://progress-bar.xyz/280/?title=Progress&width=250" />
 </td>
 
 </tr>
