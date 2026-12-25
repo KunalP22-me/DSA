@@ -186,7 +186,7 @@ flowchart LR
 <td><b>Math (Common sense logic)</b></td>
 
 <td>
-<img src="https://progress-bar.xyz/157/?title=Progress&width=250" />
+<img src="https://progress-bar.xyz/160/?title=Progress&width=250" />
 </td>
 
 </tr>
